@@ -10,7 +10,7 @@
   <header>
     <div class="top-bar">
       <div class="logo">
-        <strong>Community<br>Science museum<br>Steinkjerrrrrrrrrrrrr</strong>
+        <strong>Community<br>Science museum<br></strong>
       </div>
       <div class="search-cart-login">
         <input type="text" placeholder="Search" >
