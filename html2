@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Community Science Museum Steinkjer</title>
+  <link rel="stylesheet" type="text/css" href="./vics.css"/>
+  
+<body>
+
+  <header>
+    <div class="top-bar">
+      <div class="logo">
+        <strong>Community<br>Science museum<br>Steinkjer</strong>
+      </div>
+      <div class="search-cart-login">
+        <input type="text" placeholder="Search" >
+        <button class="search-btn">&#128269;</button>
+        
+        
+      </div>
+      <div class="container">
+        <button class="image-button">
+            <img src="./Pictures/cart - Copy.png" alt="Icon 2" class="image"> <!-- first image in its own button -->
+        </button>
+        <img src="./Pictures/contact.png" alt="Icon" class="image"> <!-- Image on the left -->
+        <div class="buttons">
+            <button>Login</button>
+            <button>Register</button>
+        </div>
+    </div>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">MUSEUM PROGRAMS</a></li>
+        <li><a href="#">EXPLORE</a></li>
+        <li><a href="#">EVENTS</a></li>
+        <li><a href="#">EXHIBITIONS</a></li>
+        <li><a href="#">VISIT US</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <img src="./Pictures/image3.png" alt="Children in Science Lab" class="hero-image">
+  </main>
+  <section class="cosmology-section">
+  <div class="cosmology-content">
+    <div class="cosmology-image">
+      <img src="./Pictures/cosomolyg.png" alt="Cosmology Exhibit">
+    </div>
+    <div class="cosmology-text">
+      <h2>Cosmology</h2>
+      <p>
+        Explore the wonders of our cosmos. Our fantastic exhibition, 
+        ‘The Sky Above Us’, explores the night sky and what we can see and know 
+        about the universe around us. We’ll locate the various constellations and galaxies 
+        that can be seen and learn a bit about the early navigators who used the stars to travel by.
+      </p>
+    </div>
+  </div>
+  <div class="nav-section">
+    <div class="nav-button green">Home</div>
+    <div class="nav-button blue">Events</div>
+    <div class="nav-button purple">Programs</div>
+    <div class="nav-button dark-blue">Exhibitions</div>
+    <div class="nav-button green">Explore</div>
+    <div class="nav-button blue">Visit Us</div>
+  </div>
+  
+</section>
+<footer>
+  <div class="footer-top">
+    <div class="socials">
+      <h3>Follow us</h3>
+      <div class="icons">
+        <img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook" />
+        <img src="https://img.icons8.com/color/48/instagram-new.png" alt="Instagram" />
+        <img src="https://img.icons8.com/color/48/tiktok--v1.png" alt="TikTok" />
+        <img src="https://img.icons8.com/color/48/twitter--v1.png" alt="Twitter" />
+      </div>
+    </div>
+    <div class="payment">
+      <h3>Pay With</h3>
+      <img src="https://img.icons8.com/color/48/visa.png" alt="Visa" />
+      <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard" />
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>
+      <p><strong>Community</strong></p>
+      <p><strong>Science museum</strong></p>
+      <p><strong>Steinkjer</strong></p>
+    </div>
+    <div class="contact">
+      <p><strong>Tel. +474583991</strong></p>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
